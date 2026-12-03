@@ -1,0 +1,22 @@
+[project]
+name = "business-ops-qa"
+version = "0.1.0"
+description = "Feishu operations assistant for code, logs, and business data"
+readme = "README.md"
+authors = [
+    { name = "tony", email = "cyk4347@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "aliyun-log-python-sdk>=0.9.55,<1",
+    "claude-agent-sdk>=0.2.177,<0.3",
+    "lark-oapi>=1.5,<2",
+    "psycopg[binary]>=3.3,<4",
+]
+
+[project.scripts]
+business-ops-qa = "business_ops_qa:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
